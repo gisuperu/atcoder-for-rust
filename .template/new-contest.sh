@@ -58,6 +58,7 @@ edition = "2024"
 
 [dependencies]
 proconio = "0.5.0"
+itertools = "0.11.0"
 EOF
 
     for problem in a b c d e f g; do
